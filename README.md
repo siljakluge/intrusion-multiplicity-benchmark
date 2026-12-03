@@ -119,16 +119,3 @@ The `paper/proposal/` directory contains the previous ICMCIS-2027 manuscript dra
 
 The factorized training design was adapted from the author's existing project; differences (sampling, split handling, fully dimensional SHAP, file formats) are described in [docs/METHODS.md](docs/METHODS.md). This archive intentionally includes **no LICENSE** yet: select a software license and verify permission to publish work produced within institutional/employer research before placing it on GitHub. See [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md).
 
-## Starting a **new** GitHub repository
-
-The archive is not an already-created GitHub repository. After extraction and review, from inside its root:
-
-```bash
-git init
-git add .
-git commit -m "Initial IDS model-multiplicity research pipeline"
-# Requires GitHub CLI and a user-approved new repository name/visibility:
-gh repo create intrusion-multiplicity-benchmark --private --source=. --remote=origin --push
-```
-
-Choose a software license and complete the release checklist **before changing visibility to public**. The old repository is not modified by these instructions.
